@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "home": {
+      "title": "BAOBÁ — Beleza que nasce das raízes",
+      "description": "A Baobá nasce para construir um novo universo de beleza afrodescendente — começando pelos cabelos e crescendo muito além deles."
+    },
+    "sobre": {
+      "title": "A BAOBÁ",
+      "description": "Antes de criar produtos, decidimos criar uma visão. Conheça a origem, o propósito e o futuro da Baobá."
+    },
+    "manifesto": {
+      "title": "MANIFESTO",
+      "description": "Não nascemos para ensinar ninguém a ser bonito. Nascemos para cuidar da beleza que já existe."
+    },
+    "universo": {
+      "title": "O UNIVERSO BAOBÁ",
+      "description": "O cabelo é o primeiro capítulo. A beleza é o universo. Haircare, skincare, bodycare e beauty."
+    },
+    "fundadores": {
+      "title": "AS MENTES POR TRÁS DA BAOBÁ",
+      "description": "Conheça João Ribeiro (CRO) e Thayane Martins (CEO), os fundadores da Baobá."
+    },
+    "loja": {
+      "title": "LOJA BAOBÁ",
+      "description": "O primeiro capítulo está chegando. Estamos preparando nossa primeira coleção de cuidados para cabelos afrodescendentes."
+    },
+    "historias": {
+      "title": "HISTÓRIAS BAOBÁ",
+      "description": "O espaço editorial da Baobá: beleza, cabelos, pele, ciência cosmética e cultura."
+    }
+  },
+  "nav": {
+    "aBaoba": "A BAOBÁ",
+    "manifesto": "MANIFESTO",
+    "universo": "UNIVERSO",
+    "historias": "HISTÓRIAS",
+    "fundadores": "FUNDADORES",
+    "loja": "LOJA",
+    "facaParte": "FAÇA PARTE",
+    "abrirMenu": "Abrir menu",
+    "fecharMenu": "Fechar menu",
+    "inicio": "Início"
+  },
+  "intl": {
+    "emBreve": "Em breve",
+    "trocarIdioma": "Alterar idioma"
+  },
+  "hero": {
+    "eyebrow": "Beleza afrodescendente",
+    "tituloA": "A beleza tem",
+    "tituloB": "raízes.",
+    "texto": "A Baobá nasce para construir um novo universo de beleza afrodescendente — começando pelos cabelos e crescendo muito além deles.",
+    "ctaPrimario": "FAÇA PARTE",
+    "ctaSecundario": "CONHEÇA NOSSA VISÃO",
+    "rolar": "Role para descobrir"
+  },
+  "coroa": {
+    "eyebrow": "Identidade",
+    "titulo": "CADA COROA TEM UMA HISTÓRIA.",
+    "texto": "O cabelo anuncia antes de qualquer palavra. Guarda memória, afirma presença e conta de onde a gente vem.",
+    "itens": [
+      { "legenda": "A trança que guarda história em cada linha." },
+      { "legenda": "O cacheado que ocupa o espaço sem pedir licença." },
+      { "legenda": "O black power que nunca precisou de explicação." }
+    ],
+    "citacao": "Chamaram de volume. Chamaram de rebeldia. Nós sempre chamamos pelo nome verdadeiro: coroa.",
+    "assinaturaNome": "Thayane Martins",
+    "assinaturaCargo": "Fundadora & CEO"
+  },
+  "raizes": {
+    "eyebrow": "Origem",
+    "titulo": "NASCEMOS DAS RAÍZES.",
+    "paragrafo1": "O baobá é uma das árvores mais resilientes do planeta: cresce onde quase nada cresce, resiste a longos períodos de seca e permanece de pé por séculos.",
+    "paragrafo2": "Carregamos esse nome como direção — não como ornamento. Uma casa construída para durar, crescer e conectar pessoas à própria origem.",
+    "creditoFoto": "Avenida dos Baobás, Madagascar"
+  },
+  "universoHome": {
+    "eyebrow": "Visão",
+    "titulo": "UM UNIVERSO DE BELEZA.",
+    "texto": "Começamos pelos cabelos. Mas não pretendemos parar neles.",
+    "cta": "EXPLORAR O UNIVERSO",
+    "itens": [
+      { "nome": "HAIRCARE", "descricao": "Onde tudo começa.", "status": "AGORA" },
+      { "nome": "SKINCARE", "descricao": "O próximo capítulo.", "status": "PRÓXIMO" },
+      { "nome": "BODYCARE", "descricao": "Novas formas de cuidado.", "status": "FUTURO" },
+      { "nome": "BEAUTY", "descricao": "Um universo em expansão.", "status": "FUTURO" }
+    ]
+  },
+  "capitulo": {
+    "eyebrow": "Haircare",
+    "titulo": "O PRIMEIRO CAPÍTULO É SOBRE CABELOS.",
+    "texto": "Nossa primeira coleção está sendo desenvolvida com foco nas reais necessidades de cabelos crespos, cacheados e em transição — da hidratação ao tratamento completo.",
+    "listaTitulo": "O que estamos desenvolvendo:",
+    "necessidades": ["Hidratação", "Nutrição", "Definição", "Tratamento", "Cuidado diário"],
+    "selo": "EM DESENVOLVIMENTO",
+    "nota": "Sem promessas antecipadas. Quando estiver pronto, será digno da sua coroa.",
+    "ctaLoja": "VISITAR A LOJA"
+  },
+  "ciencia": {
+    "eyebrow": "Pesquisa & Desenvolvimento",
+    "titulo": "ANCESTRALIDADE INSPIRA.\nCIÊNCIA DESENVOLVE.",
+    "paragrafo1": "A beleza afrodescendente sempre existiu. Nosso trabalho é desenvolver formulações capazes de cuidar dela com a profundidade que ela merece.",
+    "paragrafo2": "Estamos construindo nossos processos de pesquisa e desenvolvimento com rigor cosmético, segurança e transparência — qualidade real, sem atalhos.",
+    "pilares": [
+      { "numero": "01", "nome": "Pesquisa" },
+      { "numero": "02", "nome": "Formulação" },
+      { "numero": "03", "nome": "Qualidade" },
+      { "numero": "04", "nome": "Segurança" }
+    ],
+    "altImagem": "Mãos com luvas manipulando creme cosmético em laboratório"
+  },
+  "fundadores": {
+    "eyebrow": "Fundadores",
+    "titulo": "MENTES BRILHANTES POR TRÁS DA BAOBÁ.",
+    "texto": "Uma marca se sustenta em visão. A nossa nasce do encontro entre ambição e propósito.",
+    "joao": {
+      "nome": "JOÃO RIBEIRO",
+      "cargo": "Chief Revenue Officer — CRO",
+      "frase": "Toda grande marca começa com uma conversa honesta. Estamos começando a nossa.",
+      "retratoAlt": "Retrato de João Ribeiro, cofundador e Chief Revenue Officer da Baobá"
+    },
+    "thayane": {
+      "nome": "THAYANE MARTINS",
+      "cargo": "Chief Executive Officer — CEO",
+      "frase": "Beleza não é promessa de transformação. É reconhecimento do que sempre existiu.",
+      "retratoAlt": "Retrato de Thayane Martins, cofundadora e Chief Executive Officer da Baobá"
+    },
+    "assinar": "Assinatura",
+    "cta": "CONHEÇA OS FUNDADORES"
+  },
+  "facaParte": {
+    "eyebrow": "Pré-lançamento",
+    "titulo": "FAÇA PARTE DESDE O COMEÇO.",
+    "texto": "A Baobá ainda está criando suas primeiras experiências de beleza. Queremos construir essa história com pessoas que entendem que beleza também é identidade."
+  },
+  "formulario": {
+    "nome": "Nome",
+    "email": "E-mail",
+    "whatsapp": "WhatsApp",
+    "paisTelefone": "País",
+    "buscarPais": "Buscar país…",
+    "nenhumPais": "Nenhum país encontrado.",
+    "interesse": "Interesse principal",
+    "interessePlaceholder": "Selecione uma opção",
+    "opcoes": {
+      "cabelos": "Cabelos",
+      "pele": "Pele",
+      "corpo": "Corpo",
+      "masculina": "Beleza masculina",
+      "feminina": "Beleza feminina",
+      "todos": "Todos",
+      "acompanhar": "Quero acompanhar a Baobá"
+    },
+    "enviar": "ENTRE PARA A BAOBÁ",
+    "enviando": "ENVIANDO…",
+    "sucessoTitulo": "Bem-vindo(a) à Baobá.",
+    "sucessoTexto": "Recebemos seu contato. Você vai acompanhar cada capítulo desta história de perto.",
+    "erroGeral": "Algo deu errado. Tente novamente em instantes.",
+    "validacao": {
+      "obrigatorio": "Preencha este campo.",
+      "email": "Insira um e-mail válido.",
+      "telefone": "Insira um número de telefone válido.",
+      "nome": "Informe seu nome.",
+      "selecione": "Selecione uma opção."
+    },
+    "privacidade": "Seus dados ficam conosco. Sem spam."
+  },
+  "ctaFinal": {
+    "titulo": "A HISTÓRIA ESTÁ APENAS COMEÇANDO.",
+    "texto": "O primeiro capítulo é sobre cabelos. O universo é sobre beleza.",
+    "cta": "ENTRE PARA A BAOBÁ",
+    "creditoFoto": "Avenida dos Baobás, Madagascar"
+  },
+  "footer": {
+    "empresa": "BAOBAB COSMETICS MANUFACTURING COMPANY LTDA",
+    "colMarca": "MARCA",
+    "colUniverso": "UNIVERSO",
+    "colExperiencia": "EXPERIÊNCIA",
+    "direitos": "Todos os direitos reservados.",
+    "voltarTopo": "Voltar ao topo"
+  },
+  "pageSobre": {
+    "eyebrow": "Sobre",
+    "declaracao": "ANTES DE CRIAR PRODUTOS,\nDECIDIMOS CRIAR UMA VISÃO.",
+    "introducao": "A Baobá é uma empresa de beleza afrodescendente em construção — nascida no Brasil, pensada para o mundo.",
+    "blocos": [
+      {
+        "titulo": "Onde tudo começou",
+        "texto": "A Baobá nasceu de uma constatação simples: a beleza afrodescendente move cultura, estética e economia — mas ainda espera produtos à altura dessa grandeza. Decidimos ocupar esse espaço."
+      },
+      {
+        "titulo": "Por que baobá",
+        "texto": "Capaz de viver séculos, o baobá reserva água nos tempos de seca e cresce mesmo quando o ambiente sugere o contrário. Raiz profunda, copa alta: é assim que imaginamos esta casa."
+      },
+      {
+        "titulo": "Cabelo é o começo",
+        "texto": "Nosso primeiro capítulo é dedicado aos cabelos crespos, cacheados e em transição. Mas o mapa é maior: skincare, bodycare, fragrâncias e tudo o que a beleza afrodescendente pedir a seguir."
+      }
+    ],
+    "filosofiaTitulo": "FILOSOFIA",
+    "filosofia": [
+      { "termo": "Coroa", "definicao": "Você já é a coroa. Nossos produtos existem para cuidar dela." },
+      { "termo": "Raízes", "definicao": "Identidade não se aplica por cima. Se reconhece de dentro." },
+      { "termo": "Ciência", "definicao": "Rigor cosmético a serviço da beleza real." },
+      { "termo": "Futuro", "definicao": "Uma marca construída para atravessar gerações." }
+    ],
+    "encontrosTitulo": "FEITA PARA MUITOS ENCONTROS",
+    "encontrosTexto": "Esta página também é endereço para parceiros, fornecedores, imprensa e futuros colaboradores. Se a nossa visão conversa com a sua, vamos construir juntos.",
+    "cta": "FAÇA PARTE"
+  },
+  "pageManifesto": {
+    "eyebrow": "Manifesto",
+    "linhas": [
+      "Não nascemos para ensinar ninguém a ser bonito.",
+      "Nascemos para cuidar da beleza que já existe.",
+      "A coroa veio antes de nós. O cuidado é que chegou tarde.",
+      "Por isso começamos pelo cabelo:",
+      "é ali que identidade vira toque, memória vira estilo e presença vira poder.",
+      "Não vendemos transformação. Acompanhamos conquista.",
+      "Não falamos de tendência. Falamos de pertencimento.",
+      "Raízes profundas. Crescimento alto.",
+      "Isso é a Baobá."
+    ],
+    "destaqueIndice": 1,
+    "assinatura": "BAOBÁ — MANIFESTO"
+  },
+  "pageUniverso": {
+    "eyebrow": "Universo",
+    "titulo": "O UNIVERSO BAOBÁ",
+    "lead": "O cabelo é o primeiro capítulo. A beleza é o universo.",
+    "expansoes": [
+      {
+        "nome": "HAIRCARE",
+        "status": "AGORA",
+        "selo": "EM DESENVOLVIMENTO",
+        "titulo": "Onde tudo começa",
+        "texto": "Estamos desenvolvendo nossa primeira coleção para cabelos crespos, cacheados e em transição. Hidratação, nutrição, definição e tratamento — com rigor cosmético e respeito à identidade de cada fio."
+      },
+      {
+        "nome": "SKINCARE",
+        "status": "PRÓXIMO",
+        "selo": "",
+        "titulo": "O próximo capítulo",
+        "texto": "Já está no nosso mapa. Pele negra merece ciência específica — não adaptações genéricas."
+      },
+      {
+        "nome": "BODYCARE",
+        "status": "FUTURO",
+        "selo": "",
+        "titulo": "Novas formas de cuidado",
+        "texto": "Cuidado para o corpo que ocupa espaços com orgulho."
+      },
+      {
+        "nome": "BEAUTY",
+        "status": "FUTURO",
+        "selo": "",
+        "titulo": "Um universo em expansão",
+        "texto": "Beleza como expressão total — o futuro desta casa em todas as suas dimensões."
+      }
+    ],
+    "encerramento": "Um universo em expansão — na velocidade certa.",
+    "cta": "QUERO SER AVISADO",
+    "alts": {
+      "haircare": "Close-up de cabelo afro com brincos dourados",
+      "skincare": "Retrato de mulher negra com sorriso sereno",
+      "bodycare": "Mulher negra com adorno de pérolas",
+      "beauty": "Retrato editorial de beleza com maquiagem expressiva"
+    }
+  },
+  "pageFundadores": {
+    "eyebrow": "Fundadores",
+    "titulo": "AS MENTES\nPOR TRÁS DA BAOBÁ.",
+    "lead": "Duas visões, uma direção.",
+    "bioEmBreve": "Biografia completa em preparação.",
+    "fotoEmBreve": "Fotografia oficial em breve",
+    "ctaTexto": "Quer construir esta história com a gente?",
+    "cta": "FAÇA PARTE"
+  },
+  "pageLoja": {
+    "eyebrow": "Loja",
+    "selo": "EM BREVE",
+    "titulo": "O PRIMEIRO CAPÍTULO ESTÁ CHEGANDO.",
+    "texto1": "Estamos preparando nossa primeira coleção de cuidados para cabelos afrodescendentes.",
+    "texto2": "Quando chegar, vai estar aqui — nesta mesma página.",
+    "avisoTitulo": "QUERO SER AVISADO",
+    "estruturaNota": ""
+  },
+  "pageHistorias": {
+    "eyebrow": "Editorial",
+    "titulo": "HISTÓRIAS BAOBÁ",
+    "lead": "Beleza, cabelos, pele, ciência cosmética e cultura — histórias contadas pela nossa perspectiva.",
+    "emBreve": "Estamos escrevendo os primeiros capítulos.",
+    "categoriasTitulo": "O QUE VAI ENCONTRAR POR AQUI",
+    "categorias": ["Beleza", "Cabelos", "Pele", "Ciência cosmética", "Cultura", "Especialistas"],
+    "ctaTexto": "Quer acompanhar desde o início?",
+    "cta": "ACOMPANHE A BAOBÁ"
+  },
+  "naoEncontrado": {
+    "titulo": "Página não encontrada",
+    "texto": "O endereço que você tentou abrir não existe ou mudou de lugar.",
+    "voltar": "Voltar ao início"
+  }
+}

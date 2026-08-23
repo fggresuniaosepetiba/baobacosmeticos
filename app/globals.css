@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "flag-icons/css/flag-icons.min.css";
+
+@theme inline {
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-manrope);
+  --font-script: var(--font-allura);
+}
+
+@theme {
+  --color-ivory: #f7f3ef;
+  --color-ivory-soft: #fbfaf7;
+  --color-night: #171009;
+  --color-espresso: #221503;
+  --color-bark: #3a2611;
+  --color-clay: #573d20;
+  --color-gold: #dda342;
+  --color-gold-light: #ebc46c;
+  --color-gold-deep: #915105;
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-ivory font-sans text-espresso antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-gold text-espresso;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-clay) var(--color-espresso);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-espresso);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-clay);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold-deep);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-16;
+}
+
+@utility hairline-gold {
+  background-image: linear-gradient(
+    to right,
+    transparent,
+    var(--color-gold),
+    transparent
+  );
+}
